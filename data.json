@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Конференція розробників",
+    "description": "Основи Node.js та архітектури серверів",
+    "date": "2023-11-15",
+    "organizer": "IT Hub"
+  },
+  {
+    "title": "Майстер-клас з HTTP",
+    "description": "Створення базового сервера з нуля",
+    "date": "2023-11-20",
+    "organizer": "Tech Academy"
+  }
+]
